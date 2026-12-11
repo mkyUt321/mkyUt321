@@ -10,6 +10,10 @@ Networking / Security / CTF / Reinforcement Learning
 
 ネットワーク / セキュリティ / CTF / 強化学習
 
+## ✍️ Writing
+ 
+CTF Writeup を [Zenn](https://zenn.dev/mkyut321) で公開しています。
+
 ## 🛠 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
