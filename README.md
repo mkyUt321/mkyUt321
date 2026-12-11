@@ -11,6 +11,8 @@ Networking / Security / CTF / Reinforcement Learning
 ネットワーク / セキュリティ / CTF / 強化学習
 
 ## ✍️ Writing
+
+I publish CTF writeups on [Zenn](https://zenn.dev/mkyut321) (in Japanese).
  
 CTF Writeup を [Zenn](https://zenn.dev/mkyut321) で公開しています。
 
